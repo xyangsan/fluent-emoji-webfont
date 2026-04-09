@@ -1,0 +1,734 @@
+[
+  {
+    "tts": "kiss mark",
+    "glyph": "💋",
+    "group": "Smileys & Emotion",
+    "unicode": "1f48b"
+  },
+  {
+    "tts": "beating heart",
+    "glyph": "💓",
+    "group": "Smileys & Emotion",
+    "unicode": "1f493"
+  },
+  {
+    "tts": "broken heart",
+    "glyph": "💔",
+    "group": "Smileys & Emotion",
+    "unicode": "1f494"
+  },
+  {
+    "tts": "two hearts",
+    "glyph": "💕",
+    "group": "Smileys & Emotion",
+    "unicode": "1f495"
+  },
+  {
+    "tts": "sparkling heart",
+    "glyph": "💖",
+    "group": "Smileys & Emotion",
+    "unicode": "1f496"
+  },
+  {
+    "tts": "growing heart",
+    "glyph": "💗",
+    "group": "Smileys & Emotion",
+    "unicode": "1f497"
+  },
+  {
+    "tts": "heart with arrow",
+    "glyph": "💘",
+    "group": "Smileys & Emotion",
+    "unicode": "1f498"
+  },
+  {
+    "tts": "blue heart",
+    "glyph": "💙",
+    "group": "Smileys & Emotion",
+    "unicode": "1f499"
+  },
+  {
+    "tts": "green heart",
+    "glyph": "💚",
+    "group": "Smileys & Emotion",
+    "unicode": "1f49a"
+  },
+  {
+    "tts": "yellow heart",
+    "glyph": "💛",
+    "group": "Smileys & Emotion",
+    "unicode": "1f49b"
+  },
+  {
+    "tts": "purple heart",
+    "glyph": "💜",
+    "group": "Smileys & Emotion",
+    "unicode": "1f49c"
+  },
+  {
+    "tts": "heart with ribbon",
+    "glyph": "💝",
+    "group": "Smileys & Emotion",
+    "unicode": "1f49d"
+  },
+  {
+    "tts": "revolving hearts",
+    "glyph": "💞",
+    "group": "Smileys & Emotion",
+    "unicode": "1f49e"
+  },
+  {
+    "tts": "heart decoration",
+    "glyph": "💟",
+    "group": "Smileys & Emotion",
+    "unicode": "1f49f"
+  },
+  {
+    "tts": "black heart",
+    "glyph": "🖤",
+    "group": "Smileys & Emotion",
+    "unicode": "1f5a4"
+  },
+  {
+    "tts": "grinning face",
+    "glyph": "😀",
+    "group": "Smileys & Emotion",
+    "unicode": "1f600"
+  },
+  {
+    "tts": "beaming face with smiling eyes",
+    "glyph": "😁",
+    "group": "Smileys & Emotion",
+    "unicode": "1f601"
+  },
+  {
+    "tts": "face with tears of joy",
+    "glyph": "😂",
+    "group": "Smileys & Emotion",
+    "unicode": "1f602"
+  },
+  {
+    "tts": "grinning face with smiling eyes",
+    "glyph": "😄",
+    "group": "Smileys & Emotion",
+    "unicode": "1f604"
+  },
+  {
+    "tts": "grinning face with sweat",
+    "glyph": "😅",
+    "group": "Smileys & Emotion",
+    "unicode": "1f605"
+  },
+  {
+    "tts": "grinning squinting face",
+    "glyph": "😆",
+    "group": "Smileys & Emotion",
+    "unicode": "1f606"
+  },
+  {
+    "tts": "smiling face with halo",
+    "glyph": "😇",
+    "group": "Smileys & Emotion",
+    "unicode": "1f607"
+  },
+  {
+    "tts": "smiling face with horns",
+    "glyph": "😈",
+    "group": "Smileys & Emotion",
+    "unicode": "1f608"
+  },
+  {
+    "tts": "winking face",
+    "glyph": "😉",
+    "group": "Smileys & Emotion",
+    "unicode": "1f609"
+  },
+  {
+    "tts": "smiling face with smiling eyes",
+    "glyph": "😊",
+    "group": "Smileys & Emotion",
+    "unicode": "1f60a"
+  },
+  {
+    "tts": "face savoring food",
+    "glyph": "😋",
+    "group": "Smileys & Emotion",
+    "unicode": "1f60b"
+  },
+  {
+    "tts": "relieved face",
+    "glyph": "😌",
+    "group": "Smileys & Emotion",
+    "unicode": "1f60c"
+  },
+  {
+    "tts": "smiling face with heart-eyes",
+    "glyph": "😍",
+    "group": "Smileys & Emotion",
+    "unicode": "1f60d"
+  },
+  {
+    "tts": "smiling face with sunglasses",
+    "glyph": "😎",
+    "group": "Smileys & Emotion",
+    "unicode": "1f60e"
+  },
+  {
+    "tts": "smirking face",
+    "glyph": "😏",
+    "group": "Smileys & Emotion",
+    "unicode": "1f60f"
+  },
+  {
+    "tts": "neutral face",
+    "glyph": "😐",
+    "group": "Smileys & Emotion",
+    "unicode": "1f610"
+  },
+  {
+    "tts": "expressionless face",
+    "glyph": "😑",
+    "group": "Smileys & Emotion",
+    "unicode": "1f611"
+  },
+  {
+    "tts": "unamused face",
+    "glyph": "😒",
+    "group": "Smileys & Emotion",
+    "unicode": "1f612"
+  },
+  {
+    "tts": "downcast face with sweat",
+    "glyph": "😓",
+    "group": "Smileys & Emotion",
+    "unicode": "1f613"
+  },
+  {
+    "tts": "pensive face",
+    "glyph": "😔",
+    "group": "Smileys & Emotion",
+    "unicode": "1f614"
+  },
+  {
+    "tts": "confused face",
+    "glyph": "😕",
+    "group": "Smileys & Emotion",
+    "unicode": "1f615"
+  },
+  {
+    "tts": "confounded face",
+    "glyph": "😖",
+    "group": "Smileys & Emotion",
+    "unicode": "1f616"
+  },
+  {
+    "tts": "face blowing a kiss",
+    "glyph": "😘",
+    "group": "Smileys & Emotion",
+    "unicode": "1f618"
+  },
+  {
+    "tts": "kissing face with smiling eyes",
+    "glyph": "😙",
+    "group": "Smileys & Emotion",
+    "unicode": "1f619"
+  },
+  {
+    "tts": "face with tongue",
+    "glyph": "😛",
+    "group": "Smileys & Emotion",
+    "unicode": "1f61b"
+  },
+  {
+    "tts": "winking face with tongue",
+    "glyph": "😜",
+    "group": "Smileys & Emotion",
+    "unicode": "1f61c"
+  },
+  {
+    "tts": "disappointed face",
+    "glyph": "😞",
+    "group": "Smileys & Emotion",
+    "unicode": "1f61e"
+  },
+  {
+    "tts": "worried face",
+    "glyph": "😟",
+    "group": "Smileys & Emotion",
+    "unicode": "1f61f"
+  },
+  {
+    "tts": "pouting face",
+    "glyph": "😡",
+    "group": "Smileys & Emotion",
+    "unicode": "1f621"
+  },
+  {
+    "tts": "crying face",
+    "glyph": "😢",
+    "group": "Smileys & Emotion",
+    "unicode": "1f622"
+  },
+  {
+    "tts": "persevering face",
+    "glyph": "😣",
+    "group": "Smileys & Emotion",
+    "unicode": "1f623"
+  },
+  {
+    "tts": "face with steam from nose",
+    "glyph": "😤",
+    "group": "Smileys & Emotion",
+    "unicode": "1f624"
+  },
+  {
+    "tts": "sad but relieved face",
+    "glyph": "😥",
+    "group": "Smileys & Emotion",
+    "unicode": "1f625"
+  },
+  {
+    "tts": "frowning face with open mouth",
+    "glyph": "😦",
+    "group": "Smileys & Emotion",
+    "unicode": "1f626"
+  },
+  {
+    "tts": "anguished face",
+    "glyph": "😧",
+    "group": "Smileys & Emotion",
+    "unicode": "1f627"
+  },
+  {
+    "tts": "fearful face",
+    "glyph": "😨",
+    "group": "Smileys & Emotion",
+    "unicode": "1f628"
+  },
+  {
+    "tts": "weary face",
+    "glyph": "😩",
+    "group": "Smileys & Emotion",
+    "unicode": "1f629"
+  },
+  {
+    "tts": "sleepy face",
+    "glyph": "😪",
+    "group": "Smileys & Emotion",
+    "unicode": "1f62a"
+  },
+  {
+    "tts": "tired face",
+    "glyph": "😫",
+    "group": "Smileys & Emotion",
+    "unicode": "1f62b"
+  },
+  {
+    "tts": "grimacing face",
+    "glyph": "😬",
+    "group": "Smileys & Emotion",
+    "unicode": "1f62c"
+  },
+  {
+    "tts": "loudly crying face",
+    "glyph": "😭",
+    "group": "Smileys & Emotion",
+    "unicode": "1f62d"
+  },
+  {
+    "tts": "face with open mouth",
+    "glyph": "😮",
+    "group": "Smileys & Emotion",
+    "unicode": "1f62e"
+  },
+  {
+    "tts": "face exhaling",
+    "glyph": "😮‍💨",
+    "group": "Smileys & Emotion",
+    "unicode": "1f62e 200d 1f4a8"
+  },
+  {
+    "tts": "hushed face",
+    "glyph": "😯",
+    "group": "Smileys & Emotion",
+    "unicode": "1f62f"
+  },
+  {
+    "tts": "anxious face with sweat",
+    "glyph": "😰",
+    "group": "Smileys & Emotion",
+    "unicode": "1f630"
+  },
+  {
+    "tts": "face screaming in fear",
+    "glyph": "😱",
+    "group": "Smileys & Emotion",
+    "unicode": "1f631"
+  },
+  {
+    "tts": "astonished face",
+    "glyph": "😲",
+    "group": "Smileys & Emotion",
+    "unicode": "1f632"
+  },
+  {
+    "tts": "flushed face",
+    "glyph": "😳",
+    "group": "Smileys & Emotion",
+    "unicode": "1f633"
+  },
+  {
+    "tts": "sleeping face",
+    "glyph": "😴",
+    "group": "Smileys & Emotion",
+    "unicode": "1f634"
+  },
+  {
+    "tts": "face with crossed-out eyes",
+    "glyph": "😵",
+    "group": "Smileys & Emotion",
+    "unicode": "1f635"
+  },
+  {
+    "tts": "face with spiral eyes",
+    "glyph": "😵‍💫",
+    "group": "Smileys & Emotion",
+    "unicode": "1f635 200d 1f4ab"
+  },
+  {
+    "tts": "face without mouth",
+    "glyph": "😶",
+    "group": "Smileys & Emotion",
+    "unicode": "1f636"
+  },
+  {
+    "tts": "face with medical mask",
+    "glyph": "😷",
+    "group": "Smileys & Emotion",
+    "unicode": "1f637"
+  },
+  {
+    "tts": "smiling cat with heart-eyes",
+    "glyph": "😻",
+    "group": "Smileys & Emotion",
+    "unicode": "1f63b"
+  },
+  {
+    "tts": "kissing cat",
+    "glyph": "😽",
+    "group": "Smileys & Emotion",
+    "unicode": "1f63d"
+  },
+  {
+    "tts": "slightly frowning face",
+    "glyph": "🙁",
+    "group": "Smileys & Emotion",
+    "unicode": "1f641"
+  },
+  {
+    "tts": "slightly smiling face",
+    "glyph": "🙂",
+    "group": "Smileys & Emotion",
+    "unicode": "1f642"
+  },
+  {
+    "tts": "upside-down face",
+    "glyph": "🙃",
+    "group": "Smileys & Emotion",
+    "unicode": "1f643"
+  },
+  {
+    "tts": "face with rolling eyes",
+    "glyph": "🙄",
+    "group": "Smileys & Emotion",
+    "unicode": "1f644"
+  },
+  {
+    "tts": "white heart",
+    "glyph": "🤍",
+    "group": "Smileys & Emotion",
+    "unicode": "1f90d"
+  },
+  {
+    "tts": "brown heart",
+    "glyph": "🤎",
+    "group": "Smileys & Emotion",
+    "unicode": "1f90e"
+  },
+  {
+    "tts": "zipper-mouth face",
+    "glyph": "🤐",
+    "group": "Smileys & Emotion",
+    "unicode": "1f910"
+  },
+  {
+    "tts": "money-mouth face",
+    "glyph": "🤑",
+    "group": "Smileys & Emotion",
+    "unicode": "1f911"
+  },
+  {
+    "tts": "face with thermometer",
+    "glyph": "🤒",
+    "group": "Smileys & Emotion",
+    "unicode": "1f912"
+  },
+  {
+    "tts": "nerd face",
+    "glyph": "🤓",
+    "group": "Smileys & Emotion",
+    "unicode": "1f913"
+  },
+  {
+    "tts": "thinking face",
+    "glyph": "🤔",
+    "group": "Smileys & Emotion",
+    "unicode": "1f914"
+  },
+  {
+    "tts": "face with head-bandage",
+    "glyph": "🤕",
+    "group": "Smileys & Emotion",
+    "unicode": "1f915"
+  },
+  {
+    "tts": "smiling face with open hands",
+    "glyph": "🤗",
+    "group": "Smileys & Emotion",
+    "unicode": "1f917"
+  },
+  {
+    "tts": "handshake",
+    "glyph": "🤝",
+    "group": "People & Body",
+    "unicode": "1f91d"
+  },
+  {
+    "tts": "cowboy hat face",
+    "glyph": "🤠",
+    "group": "Smileys & Emotion",
+    "unicode": "1f920"
+  },
+  {
+    "tts": "clown face",
+    "glyph": "🤡",
+    "group": "Smileys & Emotion",
+    "unicode": "1f921"
+  },
+  {
+    "tts": "drooling face",
+    "glyph": "🤤",
+    "group": "Smileys & Emotion",
+    "unicode": "1f924"
+  },
+  {
+    "tts": "lying face",
+    "glyph": "🤥",
+    "group": "Smileys & Emotion",
+    "unicode": "1f925"
+  },
+  {
+    "tts": "sneezing face",
+    "glyph": "🤧",
+    "group": "Smileys & Emotion",
+    "unicode": "1f927"
+  },
+  {
+    "tts": "face with raised eyebrow",
+    "glyph": "🤨",
+    "group": "Smileys & Emotion",
+    "unicode": "1f928"
+  },
+  {
+    "tts": "zany face",
+    "glyph": "🤪",
+    "group": "Smileys & Emotion",
+    "unicode": "1f92a"
+  },
+  {
+    "tts": "shushing face",
+    "glyph": "🤫",
+    "group": "Smileys & Emotion",
+    "unicode": "1f92b"
+  },
+  {
+    "tts": "face with symbols on mouth",
+    "glyph": "🤬",
+    "group": "Smileys & Emotion",
+    "unicode": "1f92c"
+  },
+  {
+    "tts": "face with hand over mouth",
+    "glyph": "🤭",
+    "group": "Smileys & Emotion",
+    "unicode": "1f92d"
+  },
+  {
+    "tts": "face vomiting",
+    "glyph": "🤮",
+    "group": "Smileys & Emotion",
+    "unicode": "1f92e"
+  },
+  {
+    "tts": "smiling face with hearts",
+    "glyph": "🥰",
+    "group": "Smileys & Emotion",
+    "unicode": "1f970"
+  },
+  {
+    "tts": "yawning face",
+    "glyph": "🥱",
+    "group": "Smileys & Emotion",
+    "unicode": "1f971"
+  },
+  {
+    "tts": "smiling face with tear",
+    "glyph": "🥲",
+    "group": "Smileys & Emotion",
+    "unicode": "1f972"
+  },
+  {
+    "tts": "partying face",
+    "glyph": "🥳",
+    "group": "Smileys & Emotion",
+    "unicode": "1f973"
+  },
+  {
+    "tts": "woozy face",
+    "glyph": "🥴",
+    "group": "Smileys & Emotion",
+    "unicode": "1f974"
+  },
+  {
+    "tts": "hot face",
+    "glyph": "🥵",
+    "group": "Smileys & Emotion",
+    "unicode": "1f975"
+  },
+  {
+    "tts": "cold face",
+    "glyph": "🥶",
+    "group": "Smileys & Emotion",
+    "unicode": "1f976"
+  },
+  {
+    "tts": "disguised face",
+    "glyph": "🥸",
+    "group": "Smileys & Emotion",
+    "unicode": "1f978"
+  },
+  {
+    "tts": "face holding back tears",
+    "glyph": "🥹",
+    "group": "Smileys & Emotion",
+    "unicode": "1f979"
+  },
+  {
+    "tts": "pleading face",
+    "glyph": "🥺",
+    "group": "Smileys & Emotion",
+    "unicode": "1f97a"
+  },
+  {
+    "tts": "face with monocle",
+    "glyph": "🧐",
+    "group": "Smileys & Emotion",
+    "unicode": "1f9d0"
+  },
+  {
+    "tts": "orange heart",
+    "glyph": "🧡",
+    "group": "Smileys & Emotion",
+    "unicode": "1f9e1"
+  },
+  {
+    "tts": "light blue heart",
+    "glyph": "🩵",
+    "group": "Smileys & Emotion",
+    "unicode": "1fa75"
+  },
+  {
+    "tts": "grey heart",
+    "glyph": "🩶",
+    "group": "Smileys & Emotion",
+    "unicode": "1fa76"
+  },
+  {
+    "tts": "pink heart",
+    "glyph": "🩷",
+    "group": "Smileys & Emotion",
+    "unicode": "1fa77"
+  },
+  {
+    "tts": "melting face",
+    "glyph": "🫠",
+    "group": "Smileys & Emotion",
+    "unicode": "1fae0"
+  },
+  {
+    "tts": "saluting face",
+    "glyph": "🫡",
+    "group": "Smileys & Emotion",
+    "unicode": "1fae1"
+  },
+  {
+    "tts": "face with open eyes and hand over mouth",
+    "glyph": "🫢",
+    "group": "Smileys & Emotion",
+    "unicode": "1fae2"
+  },
+  {
+    "tts": "face with peeking eye",
+    "glyph": "🫣",
+    "group": "Smileys & Emotion",
+    "unicode": "1fae3"
+  },
+  {
+    "tts": "face with diagonal mouth",
+    "glyph": "🫤",
+    "group": "Smileys & Emotion",
+    "unicode": "1fae4"
+  },
+  {
+    "tts": "dotted line face",
+    "glyph": "🫥",
+    "group": "Smileys & Emotion",
+    "unicode": "1fae5"
+  },
+  {
+    "tts": "shaking face",
+    "glyph": "🫨",
+    "group": "Smileys & Emotion",
+    "unicode": "1fae8"
+  },
+  {
+    "tts": "frowning face",
+    "glyph": "☹️",
+    "group": "Smileys & Emotion",
+    "unicode": "2639 fe0f"
+  },
+  {
+    "tts": "heart exclamation",
+    "glyph": "❣️",
+    "group": "Smileys & Emotion",
+    "unicode": "2763 fe0f"
+  },
+  {
+    "tts": "red heart",
+    "glyph": "❤️",
+    "group": "Smileys & Emotion",
+    "unicode": "2764 fe0f"
+  },
+  {
+    "tts": "heart on fire",
+    "glyph": "❤️‍🔥",
+    "group": "Smileys & Emotion",
+    "unicode": "2764 fe0f 200d 1f525"
+  },
+  {
+    "tts": "mending heart",
+    "glyph": "❤️‍🩹",
+    "group": "Smileys & Emotion",
+    "unicode": "2764 fe0f 200d 1fa79"
+  }
+]

@@ -1,0 +1,48 @@
+
+  /* [006] */
+  @font-face {
+    font-family: 'Fluent Emoji Flat';
+    font-display: swap;
+    src: url('https://tetunori.github.io/fluent-emoji-webfont/dist/FluentEmojiFlat006.woff2') format('woff2');
+    unicode-range: U+1f9d0, U+1f9e1, U+1fa75, U+1fa76, U+1fa77, U+1fae0, U+1fae1, U+1fae2, U+1fae3, U+1fae4, U+1fae5, U+1fae8, U+2639, U+2763, U+2764, U+2764, U+200d, U+1f525, U+2764, U+200d, U+1fa79;
+  }
+
+  /* [005] */
+  @font-face {
+    font-family: 'Fluent Emoji Flat';
+    font-display: swap;
+    src: url('https://tetunori.github.io/fluent-emoji-webfont/dist/FluentEmojiFlat005.woff2') format('woff2');
+    unicode-range: U+1f920, U+1f921, U+1f924, U+1f925, U+1f927, U+1f928, U+1f92a, U+1f92b, U+1f92c, U+1f92d, U+1f92e, U+1f970, U+1f971, U+1f972, U+1f973, U+1f974, U+1f975, U+1f976, U+1f978, U+1f979, U+1f97a;
+  }
+
+  /* [004] */
+  @font-face {
+    font-family: 'Fluent Emoji Flat';
+    font-display: swap;
+    src: url('https://tetunori.github.io/fluent-emoji-webfont/dist/FluentEmojiFlat004.woff2') format('woff2');
+    unicode-range: U+1f634, U+1f635, U+1f635, U+200d, U+1f4ab, U+1f636, U+1f637, U+1f63b, U+1f63d, U+1f641, U+1f642, U+1f643, U+1f644, U+1f90d, U+1f90e, U+1f910, U+1f911, U+1f912, U+1f913, U+1f914, U+1f915, U+1f917, U+1f91d;
+  }
+
+  /* [003] */
+  @font-face {
+    font-family: 'Fluent Emoji Flat';
+    font-display: swap;
+    src: url('https://tetunori.github.io/fluent-emoji-webfont/dist/FluentEmojiFlat003.woff2') format('woff2');
+    unicode-range: U+1f61f, U+1f621, U+1f622, U+1f623, U+1f624, U+1f625, U+1f626, U+1f627, U+1f628, U+1f629, U+1f62a, U+1f62b, U+1f62c, U+1f62d, U+1f62e, U+1f62e, U+200d, U+1f4a8, U+1f62f, U+1f630, U+1f631, U+1f632, U+1f633;
+  }
+
+  /* [002] */
+  @font-face {
+    font-family: 'Fluent Emoji Flat';
+    font-display: swap;
+    src: url('https://tetunori.github.io/fluent-emoji-webfont/dist/FluentEmojiFlat002.woff2') format('woff2');
+    unicode-range: U+1f607, U+1f608, U+1f609, U+1f60a, U+1f60b, U+1f60c, U+1f60d, U+1f60e, U+1f60f, U+1f610, U+1f611, U+1f612, U+1f613, U+1f614, U+1f615, U+1f616, U+1f618, U+1f619, U+1f61b, U+1f61c, U+1f61e;
+  }
+
+  /* [001] */
+  @font-face {
+    font-family: 'Fluent Emoji Flat';
+    font-display: swap;
+    src: url('https://tetunori.github.io/fluent-emoji-webfont/dist/FluentEmojiFlat001.woff2') format('woff2');
+    unicode-range: U+1f48b, U+1f493, U+1f494, U+1f495, U+1f496, U+1f497, U+1f498, U+1f499, U+1f49a, U+1f49b, U+1f49c, U+1f49d, U+1f49e, U+1f49f, U+1f5a4, U+1f600, U+1f601, U+1f602, U+1f604, U+1f605, U+1f606;
+  }

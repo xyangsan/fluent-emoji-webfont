@@ -1,0 +1,1479 @@
+[
+  {
+    "glyph": "🌚",
+    "group": "Travel & Places",
+    "unicode": "1f31a"
+  },
+  {
+    "glyph": "🌛",
+    "group": "Travel & Places",
+    "unicode": "1f31b"
+  },
+  {
+    "glyph": "🌜",
+    "group": "Travel & Places",
+    "unicode": "1f31c"
+  },
+  {
+    "glyph": "🌬️",
+    "group": "Travel & Places",
+    "unicode": "1f32c fe0f"
+  },
+  {
+    "glyph": "🐭",
+    "group": "Animals & Nature",
+    "unicode": "1f42d"
+  },
+  {
+    "glyph": "🐮",
+    "group": "Animals & Nature",
+    "unicode": "1f42e"
+  },
+  {
+    "glyph": "🐯",
+    "group": "Animals & Nature",
+    "unicode": "1f42f"
+  },
+  {
+    "glyph": "🐰",
+    "group": "Animals & Nature",
+    "unicode": "1f430"
+  },
+  {
+    "glyph": "🐱",
+    "group": "Animals & Nature",
+    "unicode": "1f431"
+  },
+  {
+    "glyph": "🐲",
+    "group": "Animals & Nature",
+    "unicode": "1f432"
+  },
+  {
+    "glyph": "🐴",
+    "group": "Animals & Nature",
+    "unicode": "1f434"
+  },
+  {
+    "glyph": "🐵",
+    "group": "Animals & Nature",
+    "unicode": "1f435"
+  },
+  {
+    "glyph": "🐶",
+    "group": "Animals & Nature",
+    "unicode": "1f436"
+  },
+  {
+    "glyph": "🐷",
+    "group": "Animals & Nature",
+    "unicode": "1f437"
+  },
+  {
+    "glyph": "👿",
+    "group": "Smileys & Emotion",
+    "unicode": "1f47f"
+  },
+  {
+    "glyph": "😶‍🌫️",
+    "group": "Smileys & Emotion",
+    "unicode": "1f636 200d 1f32b fe0f"
+  },
+  {
+    "glyph": "🤦",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fb"
+  },
+  {
+    "glyph": "🤦",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fc"
+  },
+  {
+    "glyph": "🤦",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fd"
+  },
+  {
+    "glyph": "🤦",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fe"
+  },
+  {
+    "glyph": "🤦",
+    "group": "People & Body",
+    "unicode": "1f926 1f3ff"
+  },
+  {
+    "glyph": "🤦‍♀️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fb 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤦‍♀️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fc 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤦‍♀️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fd 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤦‍♀️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fe 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤦‍♀️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3ff 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤦‍♂️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fb 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤦‍♂️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fc 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤦‍♂️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fd 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤦‍♂️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3fe 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤦‍♂️",
+    "group": "People & Body",
+    "unicode": "1f926 1f3ff 200d 2642 fe0f"
+  },
+  {
+    "glyph": "☺️",
+    "group": "Smileys & Emotion",
+    "unicode": "263a fe0f"
+  },
+  {
+    "glyph": "🏃",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fb"
+  },
+  {
+    "glyph": "🏃",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fc"
+  },
+  {
+    "glyph": "🏃",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fd"
+  },
+  {
+    "glyph": "🏃",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fe"
+  },
+  {
+    "glyph": "🏃",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3ff"
+  },
+  {
+    "glyph": "🏃‍♀️",
+    "group": "People & Body",
+    "unicode": "1f3c3 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fb 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fc 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fd 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fe 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3ff 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fb 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fc 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fd 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fe 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3ff 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️",
+    "group": "People & Body",
+    "unicode": "1f3c3 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fb 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fc 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fd 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fe 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3ff 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fb 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fc 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fd 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fe 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3ff 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fb 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fc 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fd 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3fe 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🏃‍➡️",
+    "group": "People & Body",
+    "unicode": "1f3c3 1f3ff 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "👆",
+    "group": "People & Body",
+    "unicode": "1f446 1f3fb"
+  },
+  {
+    "glyph": "👆",
+    "group": "People & Body",
+    "unicode": "1f446 1f3fc"
+  },
+  {
+    "glyph": "👆",
+    "group": "People & Body",
+    "unicode": "1f446 1f3fd"
+  },
+  {
+    "glyph": "👆",
+    "group": "People & Body",
+    "unicode": "1f446 1f3fe"
+  },
+  {
+    "glyph": "👆",
+    "group": "People & Body",
+    "unicode": "1f446 1f3ff"
+  },
+  {
+    "glyph": "👇",
+    "group": "People & Body",
+    "unicode": "1f447 1f3fb"
+  },
+  {
+    "glyph": "👇",
+    "group": "People & Body",
+    "unicode": "1f447 1f3fc"
+  },
+  {
+    "glyph": "👇",
+    "group": "People & Body",
+    "unicode": "1f447 1f3fd"
+  },
+  {
+    "glyph": "👇",
+    "group": "People & Body",
+    "unicode": "1f447 1f3fe"
+  },
+  {
+    "glyph": "👇",
+    "group": "People & Body",
+    "unicode": "1f447 1f3ff"
+  },
+  {
+    "glyph": "👈",
+    "group": "People & Body",
+    "unicode": "1f448 1f3fb"
+  },
+  {
+    "glyph": "👈",
+    "group": "People & Body",
+    "unicode": "1f448 1f3fc"
+  },
+  {
+    "glyph": "👈",
+    "group": "People & Body",
+    "unicode": "1f448 1f3fd"
+  },
+  {
+    "glyph": "👈",
+    "group": "People & Body",
+    "unicode": "1f448 1f3fe"
+  },
+  {
+    "glyph": "👈",
+    "group": "People & Body",
+    "unicode": "1f448 1f3ff"
+  },
+  {
+    "glyph": "👉",
+    "group": "People & Body",
+    "unicode": "1f449 1f3fb"
+  },
+  {
+    "glyph": "👉",
+    "group": "People & Body",
+    "unicode": "1f449 1f3fc"
+  },
+  {
+    "glyph": "👉",
+    "group": "People & Body",
+    "unicode": "1f449 1f3fd"
+  },
+  {
+    "glyph": "👉",
+    "group": "People & Body",
+    "unicode": "1f449 1f3fe"
+  },
+  {
+    "glyph": "👉",
+    "group": "People & Body",
+    "unicode": "1f449 1f3ff"
+  },
+  {
+    "glyph": "👋",
+    "group": "People & Body",
+    "unicode": "1f44b 1f3fb"
+  },
+  {
+    "glyph": "👋",
+    "group": "People & Body",
+    "unicode": "1f44b 1f3fc"
+  },
+  {
+    "glyph": "👋",
+    "group": "People & Body",
+    "unicode": "1f44b 1f3fd"
+  },
+  {
+    "glyph": "👋",
+    "group": "People & Body",
+    "unicode": "1f44b 1f3fe"
+  },
+  {
+    "glyph": "👋",
+    "group": "People & Body",
+    "unicode": "1f44b 1f3ff"
+  },
+  {
+    "glyph": "👌",
+    "group": "People & Body",
+    "unicode": "1f44c 1f3fb"
+  },
+  {
+    "glyph": "👌",
+    "group": "People & Body",
+    "unicode": "1f44c 1f3fc"
+  },
+  {
+    "glyph": "👌",
+    "group": "People & Body",
+    "unicode": "1f44c 1f3fd"
+  },
+  {
+    "glyph": "👌",
+    "group": "People & Body",
+    "unicode": "1f44c 1f3fe"
+  },
+  {
+    "glyph": "👌",
+    "group": "People & Body",
+    "unicode": "1f44c 1f3ff"
+  },
+  {
+    "glyph": "👏",
+    "group": "People & Body",
+    "unicode": "1f44f 1f3fb"
+  },
+  {
+    "glyph": "👏",
+    "group": "People & Body",
+    "unicode": "1f44f 1f3fc"
+  },
+  {
+    "glyph": "👏",
+    "group": "People & Body",
+    "unicode": "1f44f 1f3fd"
+  },
+  {
+    "glyph": "👏",
+    "group": "People & Body",
+    "unicode": "1f44f 1f3fe"
+  },
+  {
+    "glyph": "👏",
+    "group": "People & Body",
+    "unicode": "1f44f 1f3ff"
+  },
+  {
+    "glyph": "👐",
+    "group": "People & Body",
+    "unicode": "1f450 1f3fb"
+  },
+  {
+    "glyph": "👐",
+    "group": "People & Body",
+    "unicode": "1f450 1f3fc"
+  },
+  {
+    "glyph": "👐",
+    "group": "People & Body",
+    "unicode": "1f450 1f3fd"
+  },
+  {
+    "glyph": "👐",
+    "group": "People & Body",
+    "unicode": "1f450 1f3fe"
+  },
+  {
+    "glyph": "👐",
+    "group": "People & Body",
+    "unicode": "1f450 1f3ff"
+  },
+  {
+    "glyph": "💁",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fb"
+  },
+  {
+    "glyph": "💁",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fc"
+  },
+  {
+    "glyph": "💁",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fd"
+  },
+  {
+    "glyph": "💁",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fe"
+  },
+  {
+    "glyph": "💁",
+    "group": "People & Body",
+    "unicode": "1f481 1f3ff"
+  },
+  {
+    "glyph": "💁‍♀️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fb 200d 2640 fe0f"
+  },
+  {
+    "glyph": "💁‍♀️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fc 200d 2640 fe0f"
+  },
+  {
+    "glyph": "💁‍♀️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fd 200d 2640 fe0f"
+  },
+  {
+    "glyph": "💁‍♀️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fe 200d 2640 fe0f"
+  },
+  {
+    "glyph": "💁‍♀️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3ff 200d 2640 fe0f"
+  },
+  {
+    "glyph": "💁‍♂️",
+    "group": "People & Body",
+    "unicode": "1f481 200d 2642 fe0f"
+  },
+  {
+    "glyph": "💁‍♂️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fb 200d 2642 fe0f"
+  },
+  {
+    "glyph": "💁‍♂️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fc 200d 2642 fe0f"
+  },
+  {
+    "glyph": "💁‍♂️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fd 200d 2642 fe0f"
+  },
+  {
+    "glyph": "💁‍♂️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3fe 200d 2642 fe0f"
+  },
+  {
+    "glyph": "💁‍♂️",
+    "group": "People & Body",
+    "unicode": "1f481 1f3ff 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🖐️",
+    "group": "People & Body",
+    "unicode": "1f590 1f3fb"
+  },
+  {
+    "glyph": "🖐️",
+    "group": "People & Body",
+    "unicode": "1f590 1f3fc"
+  },
+  {
+    "glyph": "🖐️",
+    "group": "People & Body",
+    "unicode": "1f590 1f3fd"
+  },
+  {
+    "glyph": "🖐️",
+    "group": "People & Body",
+    "unicode": "1f590 1f3fe"
+  },
+  {
+    "glyph": "🖐️",
+    "group": "People & Body",
+    "unicode": "1f590 1f3ff"
+  },
+  {
+    "glyph": "🙋",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fb"
+  },
+  {
+    "glyph": "🙋",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fc"
+  },
+  {
+    "glyph": "🙋",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fd"
+  },
+  {
+    "glyph": "🙋",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fe"
+  },
+  {
+    "glyph": "🙋",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3ff"
+  },
+  {
+    "glyph": "🙋‍♀️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fb 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🙋‍♀️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fc 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🙋‍♀️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fd 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🙋‍♀️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fe 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🙋‍♀️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3ff 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🙋‍♂️",
+    "group": "People & Body",
+    "unicode": "1f64b 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🙋‍♂️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fb 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🙋‍♂️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fc 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🙋‍♂️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fd 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🙋‍♂️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3fe 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🙋‍♂️",
+    "group": "People & Body",
+    "unicode": "1f64b 1f3ff 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🙌",
+    "group": "People & Body",
+    "unicode": "1f64c 1f3fb"
+  },
+  {
+    "glyph": "🙌",
+    "group": "People & Body",
+    "unicode": "1f64c 1f3fc"
+  },
+  {
+    "glyph": "🙌",
+    "group": "People & Body",
+    "unicode": "1f64c 1f3fd"
+  },
+  {
+    "glyph": "🙌",
+    "group": "People & Body",
+    "unicode": "1f64c 1f3fe"
+  },
+  {
+    "glyph": "🙌",
+    "group": "People & Body",
+    "unicode": "1f64c 1f3ff"
+  },
+  {
+    "glyph": "🙏",
+    "group": "People & Body",
+    "unicode": "1f64f 1f3fb"
+  },
+  {
+    "glyph": "🙏",
+    "group": "People & Body",
+    "unicode": "1f64f 1f3fc"
+  },
+  {
+    "glyph": "🙏",
+    "group": "People & Body",
+    "unicode": "1f64f 1f3fd"
+  },
+  {
+    "glyph": "🙏",
+    "group": "People & Body",
+    "unicode": "1f64f 1f3fe"
+  },
+  {
+    "glyph": "🙏",
+    "group": "People & Body",
+    "unicode": "1f64f 1f3ff"
+  },
+  {
+    "glyph": "🚶",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fb"
+  },
+  {
+    "glyph": "🚶",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fc"
+  },
+  {
+    "glyph": "🚶",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fd"
+  },
+  {
+    "glyph": "🚶",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fe"
+  },
+  {
+    "glyph": "🚶",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3ff"
+  },
+  {
+    "glyph": "🚶‍♀️",
+    "group": "People & Body",
+    "unicode": "1f6b6 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fb 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fc 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fd 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fe 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3ff 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fb 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fc 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fd 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fe 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♀️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3ff 200d 2640 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️",
+    "group": "People & Body",
+    "unicode": "1f6b6 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fb 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fc 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fd 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fe 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3ff 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fb 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fc 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fd 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fe 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍♂️‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3ff 200d 2642 fe0f 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fb 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fc 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fd 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3fe 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🚶‍➡️",
+    "group": "People & Body",
+    "unicode": "1f6b6 1f3ff 200d 27a1 fe0f"
+  },
+  {
+    "glyph": "🤏",
+    "group": "People & Body",
+    "unicode": "1f90f 1f3fb"
+  },
+  {
+    "glyph": "🤏",
+    "group": "People & Body",
+    "unicode": "1f90f 1f3fc"
+  },
+  {
+    "glyph": "🤏",
+    "group": "People & Body",
+    "unicode": "1f90f 1f3fd"
+  },
+  {
+    "glyph": "🤏",
+    "group": "People & Body",
+    "unicode": "1f90f 1f3fe"
+  },
+  {
+    "glyph": "🤏",
+    "group": "People & Body",
+    "unicode": "1f90f 1f3ff"
+  },
+  {
+    "glyph": "🤙",
+    "group": "People & Body",
+    "unicode": "1f919 1f3fb"
+  },
+  {
+    "glyph": "🤙",
+    "group": "People & Body",
+    "unicode": "1f919 1f3fc"
+  },
+  {
+    "glyph": "🤙",
+    "group": "People & Body",
+    "unicode": "1f919 1f3fd"
+  },
+  {
+    "glyph": "🤙",
+    "group": "People & Body",
+    "unicode": "1f919 1f3fe"
+  },
+  {
+    "glyph": "🤙",
+    "group": "People & Body",
+    "unicode": "1f919 1f3ff"
+  },
+  {
+    "glyph": "🤚",
+    "group": "People & Body",
+    "unicode": "1f91a"
+  },
+  {
+    "glyph": "🤚",
+    "group": "People & Body",
+    "unicode": "1f91a 1f3fb"
+  },
+  {
+    "glyph": "🤚",
+    "group": "People & Body",
+    "unicode": "1f91a 1f3fc"
+  },
+  {
+    "glyph": "🤚",
+    "group": "People & Body",
+    "unicode": "1f91a 1f3fd"
+  },
+  {
+    "glyph": "🤚",
+    "group": "People & Body",
+    "unicode": "1f91a 1f3fe"
+  },
+  {
+    "glyph": "🤚",
+    "group": "People & Body",
+    "unicode": "1f91a 1f3ff"
+  },
+  {
+    "glyph": "🤾",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fb"
+  },
+  {
+    "glyph": "🤾",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fc"
+  },
+  {
+    "glyph": "🤾",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fd"
+  },
+  {
+    "glyph": "🤾",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fe"
+  },
+  {
+    "glyph": "🤾",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3ff"
+  },
+  {
+    "glyph": "🤾‍♀️",
+    "group": "People & Body",
+    "unicode": "1f93e 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤾‍♀️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fb 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤾‍♀️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fc 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤾‍♀️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fd 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤾‍♀️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fe 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤾‍♀️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3ff 200d 2640 fe0f"
+  },
+  {
+    "glyph": "🤾‍♂️",
+    "group": "People & Body",
+    "unicode": "1f93e 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤾‍♂️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fb 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤾‍♂️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fc 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤾‍♂️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fd 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤾‍♂️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3fe 200d 2642 fe0f"
+  },
+  {
+    "glyph": "🤾‍♂️",
+    "group": "People & Body",
+    "unicode": "1f93e 1f3ff 200d 2642 fe0f"
+  },
+   {
+    "glyph": "🪭",
+    "group": "Objects",
+    "unicode": "1faad"
+  },
+  {
+    "glyph": "🪯",
+    "group": "Symbols",
+    "unicode": "1faaf"
+  },
+  {
+    "glyph": "🫰",
+    "group": "People & Body",
+    "unicode": "1faf0 1f3fb"
+  },
+  {
+    "glyph": "🫰",
+    "group": "People & Body",
+    "unicode": "1faf0 1f3fc"
+  },
+  {
+    "glyph": "🫰",
+    "group": "People & Body",
+    "unicode": "1faf0 1f3fd"
+  },
+  {
+    "glyph": "🫰",
+    "group": "People & Body",
+    "unicode": "1faf0 1f3fe"
+  },
+  {
+    "glyph": "🫰",
+    "group": "People & Body",
+    "unicode": "1faf0 1f3ff"
+  },
+  {
+    "glyph": "🫱",
+    "group": "People & Body",
+    "unicode": "1faf1 1f3fb"
+  },
+  {
+    "glyph": "🫱",
+    "group": "People & Body",
+    "unicode": "1faf1 1f3fc"
+  },
+  {
+    "glyph": "🫱",
+    "group": "People & Body",
+    "unicode": "1faf1 1f3fd"
+  },
+  {
+    "glyph": "🫱",
+    "group": "People & Body",
+    "unicode": "1faf1 1f3fe"
+  },
+  {
+    "glyph": "🫱",
+    "group": "People & Body",
+    "unicode": "1faf1 1f3ff"
+  },
+  {
+    "glyph": "🫲",
+    "group": "People & Body",
+    "unicode": "1faf2 1f3fb"
+  },
+  {
+    "glyph": "🫲",
+    "group": "People & Body",
+    "unicode": "1faf2 1f3fc"
+  },
+  {
+    "glyph": "🫲",
+    "group": "People & Body",
+    "unicode": "1faf2 1f3fd"
+  },
+  {
+    "glyph": "🫲",
+    "group": "People & Body",
+    "unicode": "1faf2 1f3fe"
+  },
+  {
+    "glyph": "🫲",
+    "group": "People & Body",
+    "unicode": "1faf2 1f3ff"
+  },
+  {
+    "glyph": "🫳",
+    "group": "People & Body",
+    "unicode": "1faf3 1f3fb"
+  },
+  {
+    "glyph": "🫳",
+    "group": "People & Body",
+    "unicode": "1faf3 1f3fc"
+  },
+  {
+    "glyph": "🫳",
+    "group": "People & Body",
+    "unicode": "1faf3 1f3fd"
+  },
+  {
+    "glyph": "🫳",
+    "group": "People & Body",
+    "unicode": "1faf3 1f3fe"
+  },
+  {
+    "glyph": "🫳",
+    "group": "People & Body",
+    "unicode": "1faf3 1f3ff"
+  },
+  {
+    "glyph": "🫴",
+    "group": "People & Body",
+    "unicode": "1faf4 1f3fb"
+  },
+  {
+    "glyph": "🫴",
+    "group": "People & Body",
+    "unicode": "1faf4 1f3fc"
+  },
+  {
+    "glyph": "🫴",
+    "group": "People & Body",
+    "unicode": "1faf4 1f3fd"
+  },
+  {
+    "glyph": "🫴",
+    "group": "People & Body",
+    "unicode": "1faf4 1f3fe"
+  },
+  {
+    "glyph": "🫴",
+    "group": "People & Body",
+    "unicode": "1faf4 1f3ff"
+  },
+  {
+    "glyph": "🫶",
+    "group": "People & Body",
+    "unicode": "1faf6 1f3fb"
+  },
+  {
+    "glyph": "🫶",
+    "group": "People & Body",
+    "unicode": "1faf6 1f3fc"
+  },
+  {
+    "glyph": "🫶",
+    "group": "People & Body",
+    "unicode": "1faf6 1f3fd"
+  },
+  {
+    "glyph": "🫶",
+    "group": "People & Body",
+    "unicode": "1faf6 1f3fe"
+  },
+  {
+    "glyph": "🫶",
+    "group": "People & Body",
+    "unicode": "1faf6 1f3ff"
+  },
+  {
+    "glyph": "🫷",
+    "group": "People & Body",
+    "unicode": "1faf7"
+  },
+  {
+    "glyph": "🫷",
+    "group": "People & Body",
+    "unicode": "1faf7 1f3fb"
+  },
+  {
+    "glyph": "🫷",
+    "group": "People & Body",
+    "unicode": "1faf7 1f3fc"
+  },
+  {
+    "glyph": "🫷",
+    "group": "People & Body",
+    "unicode": "1faf7 1f3fd"
+  },
+  {
+    "glyph": "🫷",
+    "group": "People & Body",
+    "unicode": "1faf7 1f3fe"
+  },
+  {
+    "glyph": "🫷",
+    "group": "People & Body",
+    "unicode": "1faf7 1f3ff"
+  },
+  {
+    "glyph": "🫸",
+    "group": "People & Body",
+    "unicode": "1faf8"
+  },
+  {
+    "glyph": "🫸",
+    "group": "People & Body",
+    "unicode": "1faf8 1f3fb"
+  },
+  {
+    "glyph": "🫸",
+    "group": "People & Body",
+    "unicode": "1faf8 1f3fc"
+  },
+  {
+    "glyph": "🫸",
+    "group": "People & Body",
+    "unicode": "1faf8 1f3fd"
+  },
+  {
+    "glyph": "🫸",
+    "group": "People & Body",
+    "unicode": "1faf8 1f3fe"
+  },
+  {
+    "glyph": "🫸",
+    "group": "People & Body",
+    "unicode": "1faf8 1f3ff"
+  },
+   {
+    "glyph": "♥️",
+    "group": "Activities",
+    "unicode": "2665 fe0f"
+  },
+  {
+    "glyph": "✋",
+    "group": "People & Body",
+    "unicode": "270b 1f3fb"
+  },
+  {
+    "glyph": "✋",
+    "group": "People & Body",
+    "unicode": "270b 1f3fc"
+  },
+  {
+    "glyph": "✋",
+    "group": "People & Body",
+    "unicode": "270b 1f3fd"
+  },
+  {
+    "glyph": "✋",
+    "group": "People & Body",
+    "unicode": "270b 1f3fe"
+  },
+  {
+    "glyph": "✋",
+    "group": "People & Body",
+    "unicode": "270b 1f3ff"
+  },
+  {
+    "glyph": "✌️",
+    "group": "People & Body",
+    "unicode": "270c 1f3fb"
+  },
+  {
+    "glyph": "✌️",
+    "group": "People & Body",
+    "unicode": "270c 1f3fc"
+  },
+  {
+    "glyph": "✌️",
+    "group": "People & Body",
+    "unicode": "270c 1f3fd"
+  },
+  {
+    "glyph": "✌️",
+    "group": "People & Body",
+    "unicode": "270c 1f3fe"
+  },
+  {
+    "glyph": "✌️",
+    "group": "People & Body",
+    "unicode": "270c 1f3ff"
+  },
+  {
+    "glyph": "✍️",
+    "group": "People & Body",
+    "unicode": "270d fe0f"
+  },
+  {
+    "glyph": "✍️",
+    "group": "People & Body",
+    "unicode": "270d 1f3fb"
+  },
+  {
+    "glyph": "✍️",
+    "group": "People & Body",
+    "unicode": "270d 1f3fc"
+  },
+  {
+    "glyph": "✍️",
+    "group": "People & Body",
+    "unicode": "270d 1f3fd"
+  },
+  {
+    "glyph": "✍️",
+    "group": "People & Body",
+    "unicode": "270d 1f3fe"
+  },
+  {
+    "glyph": "✍️",
+    "group": "People & Body",
+    "unicode": "270d 1f3ff"
+  },
+    {
+    "glyph": "🫀",
+    "group": "People & Body",
+    "unicode": "1fac0"
+  },
+    {
+    "glyph": "🤢",
+    "group": "Smileys & Emotion",
+    "unicode": "1f922"
+  },
+    {
+    "glyph": "😼",
+    "group": "Smileys & Emotion",
+    "unicode": "1f63c"
+  },
+    {
+    "glyph": "😠",
+    "group": "Smileys & Emotion",
+    "unicode": "1f620"
+  },
+    {
+    "glyph": "😝",
+    "group": "Smileys & Emotion",
+    "unicode": "1f61d"
+  },
+    {
+    "glyph": "😚",
+    "group": "Smileys & Emotion",
+    "unicode": "1f61a"
+  },
+    {
+    "glyph": "😗",
+    "group": "Smileys & Emotion",
+    "unicode": "1f617"
+  },
+    {
+    "glyph": "😃",
+    "group": "Smileys & Emotion",
+    "unicode": "1f603"
+  },
+    {
+    "glyph": "🍵",
+    "group": "Food & Drink",
+    "unicode": "1f375"
+  },
+  {
+    "glyph": "🎽",
+    "group": "Activities",
+    "unicode": "1f3bd"
+  },
+  {
+    "glyph": "👜",
+    "group": "Objects",
+    "unicode": "1f45c"
+  },
+  {
+    "glyph": "👟",
+    "group": "Objects",
+    "unicode": "1f45f"
+  },
+    {
+    "tts": "full moon face",
+    "glyph": "🌝",
+    "group": "Travel & Places",
+    "unicode": "1f31d"
+  },
+  {
+    "tts": "sun with face",
+    "glyph": "🌞",
+    "group": "Travel & Places",
+    "unicode": "1f31e"
+  }
+]

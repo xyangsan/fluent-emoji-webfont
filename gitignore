@@ -1,0 +1,53 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Build outputs
+build/
+dist/
+tmp/
+tmp-ttf/
+tmp-woff2/
+
+# Font / generated artifacts
+*.woff
+*.woff2
+*.ttf
+*.otf
+
+# Logs
+*.log
+
+# Local test artifacts
+test/confirmDist/tmp-ttf/
+test/confirmDist/tmp-woff2/
+
+# Node (if used for local tooling)
+node_modules/
+
+# Git submodule local overrides
+.fluid/
