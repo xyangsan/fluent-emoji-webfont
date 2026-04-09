@@ -8,6 +8,22 @@
 - **黑名单过滤**：可通过 `blacklist.json` 排除指定 emoji / unicode，避免不需要的字形被打包
 - **更适合按需裁剪使用**：便于为 Web、uni-app、微信小程序等场景生成精简版 emoji 字体
 
+> [!IMPORTANT]
+> 本项目使用了 **Git submodule** 管理 `fluentui-emoji` 依赖。
+> 如果只执行普通的 `git clone`，子模块内容不会自动下载完整。
+>
+> 请使用以下命令克隆仓库：
+>
+> ```bash
+> git clone --recurse-submodules https://github.com/xyangsan/fluent-emoji-webfont.git
+> ```
+>
+> 如果已经执行过 `git clone`，请再执行：
+>
+> ```bash
+> git submodule update --init --recursive
+> ```
+
 ## 关键脚本说明
 `prepare.py`
 用于准备构建所需的 emoji SVG 资源，是整个字体生成流程的预处理脚本。它的主要职责包括：
